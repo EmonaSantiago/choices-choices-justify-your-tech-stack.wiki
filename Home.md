@@ -1,4 +1,4 @@
 Welcome to the choices-choices-justify-your-tech-stack wiki!
 
-* [Onderzoek 🕵🏻‍♀️]()
+* [Onderzoek 🕵🏻‍♀️](https://github.com/EmonaSantiago/choices-choices-justify-your-tech-stack/wiki/Onderzoek)
 * [Presentatie 🎤]()
